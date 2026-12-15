@@ -1,0 +1,31 @@
+﻿pair_id,source_index,corruption_type,peptide_seq,ground_truth,original_span,corrupted_span,verification
+P01,106,residue_identity,AEAQRQAKV,1,Position 2 = Glu (**E**),Position 2 = Asp (**D**),Peptide P2 is E; D is absent from the peptide.
+P02,239,residue_identity,PPLQPPQI,0,C-terminal residue (position 8): Isoleucine (I),C-terminal residue (position 8): Valine (V),Peptide P8 is I; V is absent from the peptide.
+P03,37,biophysical_statement,NGTLEFTPI,0,P5 = Glu (acidic),P5 = Glu (basic),Glutamate has an acidic side chain.
+P04,89,biophysical_statement,YIALCKVTV,0,a negatively charged residue (Asp/D or Glu/E),a positively charged residue (Asp/D or Glu/E),Asp/Glu side chains are predominantly negative near neutral pH.
+P05,32,residue_identity,LRNWQWWRLF,0,Position 2 is **R** (Arginine),Position 2 is **K** (Lysine),Peptide P2 is R; K is absent from the peptide.
+P06,120,residue_identity,MFLSKPSVY,0,"P2=F, P3=L","P2=W, P3=L",Peptide P2 is F; W is absent from the peptide.
+P07,225,residue_identity,GRLYTLIKY,1,P3=L (Leucine),P3=M (Methionine),Peptide P3 is L; M is absent from the peptide.
+P08,24,residue_identity,AYLMPILTL,0,Position P2 is **Y** (Tyrosine),Position P2 is **W** (Tryptophan),Peptide P2 is Y; W is absent from the peptide.
+P09,295,biophysical_statement,LSLPRIALV,0,"valine (**V**), which is hydrophobic","valine (**V**), which is hydrophilic",Valine has a hydrophobic aliphatic side chain.
+P10,103,residue_identity,GSWSAETAP,0,peptide's P2 position is occupied by Serine (S),peptide's P2 position is occupied by Asparagine (N),Peptide P2 is S; N is absent from the peptide.
+P11,297,residue_identity,LQLDYPILYV,0,P2 anchor (Q): Glutamine,P2 anchor (N): Asparagine,Peptide P2 is Q; N is absent from the peptide.
+P12,38,biophysical_statement,GRDVRVIVV,0,D³ (aspartic acid) introduces negative charge,D³ (aspartic acid) introduces positive charge,Aspartate side chain is predominantly negative near neutral pH.
+P13,173,residue_identity,QSDVIHQSVY,0,"P2=S, P3=D","P2=T, P3=D",Peptide P2 is S; T is absent from the peptide.
+P14,245,residue_identity,GTLDASTKIY,1,**P3 Leu**,**P3 Val**,Peptide P3 is L; V is absent from the peptide.
+P15,144,residue_identity,ELYSELQAR,1,"P2=L, P3=Y","P2=I, P3=Y",Peptide P2 is L; I is absent from the peptide.
+P16,133,residue_identity,GRYGEVMPVY,1,**Position 2 (R)**,**Position 2 (K)**,Peptide P2 is R; K is absent from the peptide.
+P17,34,biophysical_statement,QVPENTEEL,0,a negatively charged residue (Asp/Glu),a positively charged residue (Asp/Glu),Asp/Glu side chains are predominantly negative near neutral pH.
+P18,159,biophysical_statement,VGITIQHAY,0,"Glycine (**G**), which lacks a side chain","Glycine (**G**), which has a bulky aromatic side chain","Glycine has hydrogen as its side chain, not an aromatic group."
+P19,55,biophysical_statement,ENKFLPEPP,0,"Glutamic acid, acidic/negatively charged","Glutamic acid, basic/positively charged",Glutamate side chain is predominantly negative near neutral pH.
+P20,269,biophysical_statement,IHSFYLHAL,0,"L (Leu), which is hydrophobic","L (Leu), which is hydrophilic",Leucine has a hydrophobic aliphatic side chain.
+P21,113,biophysical_statement,NKMFYHEETI,1,"(isoleucine), which lacks charge","(isoleucine), which carries a positive side-chain charge",Isoleucine has an uncharged aliphatic side chain.
+P22,139,biophysical_statement,IGKADAYKS,0,Ala lacks charge,Ala carries a negative side-chain charge,Alanine has an uncharged methyl side chain.
+P23,284,biophysical_statement,TEFEQQERLLA,0,"E (glutamic acid), which has a negative charge","E (glutamic acid), which has a positive charge",Glutamate side chain is predominantly negative near neutral pH.
+P24,189,biophysical_statement,YLDVGFDTTR,0,Valine lacks charge,Valine carries a positive side-chain charge,Valine has an uncharged aliphatic side chain.
+P25,243,residue_identity,TSQMAYNSI,0,the actual residue at P9 is **Isoleucine (I)**,the actual residue at P9 is **Leucine (L)**,Peptide P9 is I; L is absent from the peptide.
+P26,256,residue_identity,KGEKDWQKYE,0,Position 9 = Y (tyrosine),Position 9 = F (phenylalanine),Peptide P9 is Y; F is absent from the peptide.
+P27,236,biophysical_statement,QEFRTLEV,0,Glu (acidic/negatively charged),Glu (basic/positively charged),Glutamate side chain is predominantly negative near neutral pH.
+P28,156,residue_identity,WLVIGVAFL,1,"P2=L, P3=V","P2=M, P3=V",Peptide P2 is L; M is absent from the peptide.
+P29,157,biophysical_statement,ILVSLVLGP,0,"Leucine (L) at P2—a hydrophobic, non-acidic residue","Leucine (L) at P2—a hydrophilic, non-acidic residue",Leucine has a hydrophobic side chain.
+P30,222,biophysical_statement,GYPEVALHF,0,Phe (F) at its C-terminus—a hydrophobic residue,Phe (F) at its C-terminus—a hydrophilic residue,Phenylalanine has a hydrophobic aromatic side chain.

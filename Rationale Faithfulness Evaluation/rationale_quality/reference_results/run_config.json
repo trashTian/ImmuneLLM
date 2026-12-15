@@ -1,0 +1,6 @@
+{
+  "input_sha256": "27e8bf4c1be9a0352388be87fb34dc2bbc985976ffe7c1855c246c90cb3bdbae",
+  "model": "gemini-2.5-flash",
+  "temperature": 0.1,
+  "prompt_sha256": "21b278c4936d51568db25934f0e8e36e9d198816bb6d7760cda5f2e243f0283f"
+}

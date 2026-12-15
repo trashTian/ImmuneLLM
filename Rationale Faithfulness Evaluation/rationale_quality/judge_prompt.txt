@@ -1,0 +1,36 @@
+You are an expert Structural Biologist evaluating an AI-generated reasoning chain for Receptor-Peptide binding.
+
+**Ground Truth Data**:
+- Receptor Sequence: {hla_seq}
+- Peptide Sequence: {pep_seq}
+
+**AI Generated Rationale**:
+{reasoning}
+
+**Evaluation Task**:
+Please evaluate the rationale on two metrics using a 1 to 5 scale. 
+
+**Metric 1: Factuality (1-5)**
+- Focus on the *key amino acids* mentioned. 
+- *Note*: AI models often use different indexing systems (e.g., 0-based vs 1-based, or pseudo-sequence offsets). Do NOT penalize strictly for minor numbering shifts if the amino acid and its relative context are correct.
+- 5: Perfect factuality. All referenced residues exist in the sequences.
+- 4: Minor flaws (e.g., slight numbering offset) but key residues are correct.
+- 3: Moderate flaws; some hallucinated residues, but the core anchors are correct.
+- 2: Major hallucinations; critical anchors are fabricated.
+- 1: Completely fabricated sequence data.
+
+**Metric 2: Biophysical Soundness (1-5)**
+- Evaluate the scientific logic (e.g., electrostatic complementarity, steric clash, hydrophobic shielding).
+- 5: The biophysical logic is perfectly sound and supports the conclusion.
+- 4: The logic is mostly correct with minor, non-critical biological inaccuracies.
+- 3: Partially correct logic, but oversimplifies or misses a key biophysical interaction.
+- 2: Flawed logic (e.g., claiming two positive charges attract).
+- 1: Completely nonsensical biophysics.
+
+**Output Format**:
+You MUST return ONLY a JSON object. Provide a brief justification first, then the scores.
+{
+  "Evaluation_Reasoning": "Briefly explain your scores here...",
+  "Factuality_Score": 5,
+  "Biophysical_Soundness_Score": 4
+}

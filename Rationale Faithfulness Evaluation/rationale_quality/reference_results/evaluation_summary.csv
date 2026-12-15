@@ -1,0 +1,4 @@
+﻿group,n_selected,n_scored,n_pending,Factuality_Score_mean,Biophysical_Soundness_Score_mean
+ImmuneLLM (Original),30,30,0,4.5,4.466667
+Qwen3-235B (Teacher),30,30,0,5,5
+ImmuneLLM (Corrupted),30,30,0,3.633333,3.733333
