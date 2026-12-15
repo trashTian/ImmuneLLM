@@ -1,0 +1,5 @@
+subset,n,positive,negative,sensitivity,structural_n,structural_positive,structural_negative
+Full,133,56,77,0.42105263157894735,132,55,77
+Pair-disjoint,86,29,57,0.3372093023255814,85,28,57
+pTCR-disjoint,41,12,29,0.2926829268292683,41,12,29
+Joint-disjoint,12,4,8,0.3333333333333333,12,4,8

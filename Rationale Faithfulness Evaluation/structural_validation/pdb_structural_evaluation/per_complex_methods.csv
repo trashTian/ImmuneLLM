@@ -1,0 +1,793 @@
+pdbid,method,recall,precision
+8gom_C_A_E,Random-5,0.3333333333333333,0.3333333333333333
+8gom_C_A_E,Length-matched random,0.5333333333333333,0.3333333333333333
+8gom_C_A_E,All CDR3,1.0,0.3333333333333333
+8gom_C_A_E,Central five,1.0,1.0
+8gom_C_A_E,ImmuneLLM,1.0,0.625
+8gom_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.625
+8gon_C_A_E,Random-5,0.3333333333333333,0.3333333333333333
+8gon_C_A_E,Length-matched random,0.4666666666666667,0.3333333333333333
+8gon_C_A_E,All CDR3,1.0,0.3333333333333333
+8gon_C_A_E,Central five,1.0,1.0
+8gon_C_A_E,ImmuneLLM,0.6,0.42857142857142855
+8gon_C_A_E,ImmuneLLM (invalid citations penalized),0.6,0.42857142857142855
+7q99_C_A_E,Random-5,0.3333333333333333,0.4
+7q99_C_A_E,Length-matched random,0.4,0.4
+7q99_C_A_E,All CDR3,1.0,0.4
+7q99_C_A_E,Central five,0.8333333333333334,1.0
+7q99_C_A_E,ImmuneLLM,0.8333333333333334,0.8333333333333334
+7q99_C_A_E,ImmuneLLM (invalid citations penalized),0.8333333333333334,0.8333333333333334
+7q9a_C_A_E,Random-5,0.3333333333333333,0.3333333333333333
+7q9a_C_A_E,Length-matched random,0.6666666666666666,0.3333333333333333
+7q9a_C_A_E,All CDR3,1.0,0.3333333333333333
+7q9a_C_A_E,Central five,1.0,1.0
+7q9a_C_A_E,ImmuneLLM,1.0,0.5
+7q9a_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.5
+7nme_C_A_E,Random-5,0.45454545454545453,0.2727272727272727
+7nme_C_A_E,Length-matched random,0.36363636363636365,0.2727272727272727
+7nme_C_A_E,All CDR3,1.0,0.2727272727272727
+7nme_C_A_E,Central five,1.0,0.6
+7nme_C_A_E,ImmuneLLM,1.0,0.75
+7nme_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.75
+7pbe_C_A_E,Random-5,0.38461538461538464,0.3076923076923077
+7pbe_C_A_E,Length-matched random,0.5384615384615384,0.3076923076923077
+7pbe_C_A_E,All CDR3,1.0,0.3076923076923077
+7pbe_C_A_E,Central five,1.0,0.8
+7pbe_C_A_E,ImmuneLLM,0.75,0.42857142857142855
+7pbe_C_A_E,ImmuneLLM (invalid citations penalized),0.75,0.42857142857142855
+5wkh_C_A_E,Random-5,0.3333333333333333,0.4
+5wkh_C_A_E,Length-matched random,0.3333333333333333,0.4
+5wkh_C_A_E,All CDR3,1.0,0.4
+5wkh_C_A_E,Central five,0.6666666666666666,0.8
+5wkh_C_A_E,ImmuneLLM,0.6666666666666666,0.8
+5wkh_C_A_E,ImmuneLLM (invalid citations penalized),0.6666666666666666,0.8
+3w0w_C_A_E,Random-5,0.4166666666666667,0.4166666666666667
+3w0w_C_A_E,Length-matched random,0.5833333333333334,0.4166666666666667
+3w0w_C_A_E,All CDR3,1.0,0.4166666666666667
+3w0w_C_A_E,Central five,1.0,1.0
+3w0w_C_A_E,ImmuneLLM,0.8,0.5714285714285714
+3w0w_C_A_E,ImmuneLLM (invalid citations penalized),0.8,0.5714285714285714
+5w1v_C_A_E,Random-5,0.29411764705882354,0.17647058823529413
+5w1v_C_A_E,Length-matched random,0.23529411764705882,0.17647058823529413
+5w1v_C_A_E,All CDR3,1.0,0.17647058823529413
+5w1v_C_A_E,Central five,0.3333333333333333,0.2
+5w1v_C_A_E,ImmuneLLM,0.0,0.0
+5w1v_C_A_E,ImmuneLLM (invalid citations penalized),0.0,0.0
+7rtr_C_A_E,Random-5,0.45454545454545453,0.2727272727272727
+7rtr_C_A_E,Length-matched random,0.2727272727272727,0.2727272727272727
+7rtr_C_A_E,All CDR3,1.0,0.2727272727272727
+7rtr_C_A_E,Central five,1.0,0.6
+7rtr_C_A_E,ImmuneLLM,1.0,1.0
+7rtr_C_A_E,ImmuneLLM (invalid citations penalized),1.0,1.0
+2nx5_C_A_E,Random-5,0.35714285714285715,0.42857142857142855
+2nx5_C_A_E,Length-matched random,0.5714285714285714,0.42857142857142855
+2nx5_C_A_E,All CDR3,1.0,0.42857142857142855
+2nx5_C_A_E,Central five,0.6666666666666666,0.8
+2nx5_C_A_E,ImmuneLLM,0.8333333333333334,0.625
+2nx5_C_A_E,ImmuneLLM (invalid citations penalized),0.8333333333333334,0.625
+5nht_P_H_B,Random-5,0.3333333333333333,0.26666666666666666
+5nht_P_H_B,Length-matched random,0.26666666666666666,0.26666666666666666
+5nht_P_H_B,All CDR3,1.0,0.26666666666666666
+5nht_P_H_B,Central five,0.75,0.6
+5nht_P_H_B,ImmuneLLM,0.25,0.25
+5nht_P_H_B,ImmuneLLM (invalid citations penalized),0.25,0.25
+2p5e_C_A_E,Random-5,0.35714285714285715,0.35714285714285715
+2p5e_C_A_E,Length-matched random,0.42857142857142855,0.35714285714285715
+2p5e_C_A_E,All CDR3,1.0,0.35714285714285715
+2p5e_C_A_E,Central five,0.8,0.8
+2p5e_C_A_E,ImmuneLLM,0.8,0.6666666666666666
+2p5e_C_A_E,ImmuneLLM (invalid citations penalized),0.8,0.6666666666666666
+5jzi_C_A_E,Random-5,0.4166666666666667,0.25
+5jzi_C_A_E,Length-matched random,0.6666666666666666,0.25
+5jzi_C_A_E,All CDR3,1.0,0.25
+5jzi_C_A_E,Central five,1.0,0.6
+5jzi_C_A_E,ImmuneLLM,1.0,0.375
+5jzi_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.2727272727272727
+6am5_C_A_E,Random-5,0.38461538461538464,0.38461538461538464
+6am5_C_A_E,Length-matched random,0.46153846153846156,0.38461538461538464
+6am5_C_A_E,All CDR3,1.0,0.38461538461538464
+6am5_C_A_E,Central five,1.0,1.0
+6am5_C_A_E,ImmuneLLM,1.0,0.8333333333333334
+6am5_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.8333333333333334
+3mv8_C_A_E,Random-5,0.4166666666666667,0.25
+3mv8_C_A_E,Length-matched random,0.3333333333333333,0.25
+3mv8_C_A_E,All CDR3,1.0,0.25
+3mv8_C_A_E,Central five,1.0,0.6
+3mv8_C_A_E,ImmuneLLM,0.6666666666666666,0.5
+3mv8_C_A_E,ImmuneLLM (invalid citations penalized),0.6666666666666666,0.2857142857142857
+3kpr_C_A_E,Random-5,0.38461538461538464,0.38461538461538464
+3kpr_C_A_E,Length-matched random,0.46153846153846156,0.38461538461538464
+3kpr_C_A_E,All CDR3,1.0,0.38461538461538464
+3kpr_C_A_E,Central five,1.0,1.0
+3kpr_C_A_E,ImmuneLLM,1.0,0.8333333333333334
+3kpr_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.8333333333333334
+5hyj_C_A_E,Random-5,0.3125,0.0625
+5hyj_C_A_E,Length-matched random,0.375,0.0625
+5hyj_C_A_E,All CDR3,1.0,0.0625
+5hyj_C_A_E,Central five,1.0,0.2
+5hyj_C_A_E,ImmuneLLM,1.0,0.16666666666666666
+5hyj_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.16666666666666666
+6rpb_C_A_E,Random-5,0.35714285714285715,0.2857142857142857
+6rpb_C_A_E,Length-matched random,0.35714285714285715,0.2857142857142857
+6rpb_C_A_E,All CDR3,1.0,0.2857142857142857
+6rpb_C_A_E,Central five,1.0,0.8
+6rpb_C_A_E,ImmuneLLM,1.0,0.8
+6rpb_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.8
+5xov_C_A_J,Random-5,0.3125,0.375
+5xov_C_A_J,Length-matched random,0.0,0.0
+5xov_C_A_J,All CDR3,1.0,0.375
+5xov_C_A_J,Central five,0.6666666666666666,0.8
+5xov_C_A_J,ImmuneLLM,0.0,0.0
+5xov_C_A_J,ImmuneLLM (invalid citations penalized),0.0,0.0
+3uts_C_A_E,Random-5,0.3125,0.0625
+3uts_C_A_E,Length-matched random,0.375,0.0625
+3uts_C_A_E,All CDR3,1.0,0.0625
+3uts_C_A_E,Central five,1.0,0.2
+3uts_C_A_E,ImmuneLLM,1.0,0.16666666666666666
+3uts_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.16666666666666666
+6avg_P_G_D,Random-5,0.3333333333333333,0.5333333333333333
+6avg_P_G_D,Length-matched random,0.3333333333333333,0.5333333333333333
+6avg_P_G_D,All CDR3,1.0,0.5333333333333333
+6avg_P_G_D,Central five,0.375,0.6
+6avg_P_G_D,ImmuneLLM,0.375,0.6
+6avg_P_G_D,ImmuneLLM (invalid citations penalized),0.375,0.6
+7rm4_C_A_D,Random-5,0.3333333333333333,0.06666666666666667
+7rm4_C_A_D,Length-matched random,0.6,0.06666666666666667
+7rm4_C_A_D,All CDR3,1.0,0.06666666666666667
+7rm4_C_A_D,Central five,1.0,0.2
+7rm4_C_A_D,ImmuneLLM,1.0,0.1111111111111111
+7rm4_C_A_D,ImmuneLLM (invalid citations penalized),1.0,0.1111111111111111
+3pwp_C_A_E,Random-5,0.3125,0.25
+3pwp_C_A_E,Length-matched random,0.4375,0.25
+3pwp_C_A_E,All CDR3,1.0,0.25
+3pwp_C_A_E,Central five,0.75,0.6
+3pwp_C_A_E,ImmuneLLM,0.75,0.42857142857142855
+3pwp_C_A_E,ImmuneLLM (invalid citations penalized),0.75,0.42857142857142855
+7n6e_C_A_J,Random-5,0.38461538461538464,0.38461538461538464
+7n6e_C_A_J,Length-matched random,0.6923076923076923,0.38461538461538464
+7n6e_C_A_J,All CDR3,1.0,0.38461538461538464
+7n6e_C_A_J,Central five,0.8,0.8
+7n6e_C_A_J,ImmuneLLM,0.8,0.4444444444444444
+7n6e_C_A_J,ImmuneLLM (invalid citations penalized),0.8,0.4444444444444444
+3dxa_C_A_E,Random-5,0.3333333333333333,0.5333333333333333
+3dxa_C_A_E,Length-matched random,0.3333333333333333,0.5333333333333333
+3dxa_C_A_E,All CDR3,1.0,0.5333333333333333
+3dxa_C_A_E,Central five,0.625,1.0
+3dxa_C_A_E,ImmuneLLM,0.625,1.0
+3dxa_C_A_E,ImmuneLLM (invalid citations penalized),0.625,0.625
+6rp9_C_A_E,Random-5,0.3333333333333333,0.26666666666666666
+6rp9_C_A_E,Length-matched random,0.4,0.26666666666666666
+6rp9_C_A_E,All CDR3,1.0,0.26666666666666666
+6rp9_C_A_E,Central five,0.75,0.6
+6rp9_C_A_E,ImmuneLLM,0.75,0.5
+6rp9_C_A_E,ImmuneLLM (invalid citations penalized),0.75,0.5
+4mji_C_A_E,Random-5,0.38461538461538464,0.23076923076923078
+4mji_C_A_E,Length-matched random,0.46153846153846156,0.23076923076923078
+4mji_C_A_E,All CDR3,1.0,0.23076923076923078
+4mji_C_A_E,Central five,1.0,0.6
+4mji_C_A_E,ImmuneLLM,1.0,0.5
+4mji_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.42857142857142855
+6vmx_C_A_E,Random-5,0.35714285714285715,0.2857142857142857
+6vmx_C_A_E,Length-matched random,0.2857142857142857,0.2857142857142857
+6vmx_C_A_E,All CDR3,1.0,0.2857142857142857
+6vmx_C_A_E,Central five,1.0,0.8
+6vmx_C_A_E,ImmuneLLM,0.75,0.75
+6vmx_C_A_E,ImmuneLLM (invalid citations penalized),0.75,0.75
+2f53_C_A_E,Random-5,0.35714285714285715,0.35714285714285715
+2f53_C_A_E,Length-matched random,0.6428571428571429,0.35714285714285715
+2f53_C_A_E,All CDR3,1.0,0.35714285714285715
+2f53_C_A_E,Central five,0.8,0.8
+2f53_C_A_E,ImmuneLLM,0.8,0.4444444444444444
+2f53_C_A_E,ImmuneLLM (invalid citations penalized),0.8,0.4444444444444444
+3qdj_C_A_E,Random-5,0.38461538461538464,0.3076923076923077
+3qdj_C_A_E,Length-matched random,0.38461538461538464,0.3076923076923077
+3qdj_C_A_E,All CDR3,1.0,0.3076923076923077
+3qdj_C_A_E,Central five,1.0,0.8
+3qdj_C_A_E,ImmuneLLM,1.0,0.8
+3qdj_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.8
+6bj2_C_A_E,Random-5,0.38461538461538464,0.23076923076923078
+6bj2_C_A_E,Length-matched random,0.6153846153846154,0.23076923076923078
+6bj2_C_A_E,All CDR3,1.0,0.23076923076923078
+6bj2_C_A_E,Central five,1.0,0.6
+6bj2_C_A_E,ImmuneLLM,1.0,0.375
+6bj2_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.375
+3qdm_C_A_E,Random-5,0.35714285714285715,0.42857142857142855
+3qdm_C_A_E,Length-matched random,0.42857142857142855,0.42857142857142855
+3qdm_C_A_E,All CDR3,1.0,0.42857142857142855
+3qdm_C_A_E,Central five,0.8333333333333334,1.0
+3qdm_C_A_E,ImmuneLLM,0.8333333333333334,0.8333333333333334
+3qdm_C_A_E,ImmuneLLM (invalid citations penalized),0.8333333333333334,0.8333333333333334
+6avf_P_H_B,Random-5,0.35714285714285715,0.21428571428571427
+6avf_P_H_B,Length-matched random,0.5,0.21428571428571427
+6avf_P_H_B,All CDR3,1.0,0.21428571428571427
+6avf_P_H_B,Central five,0.6666666666666666,0.4
+6avf_P_H_B,ImmuneLLM,1.0,0.42857142857142855
+6avf_P_H_B,ImmuneLLM (invalid citations penalized),1.0,0.42857142857142855
+5c07_C_A_E,Random-5,0.3125,0.0625
+5c07_C_A_E,Length-matched random,0.3125,0.0625
+5c07_C_A_E,All CDR3,1.0,0.0625
+5c07_C_A_E,Central five,1.0,0.2
+5c07_C_A_E,ImmuneLLM,1.0,0.2
+5c07_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.2
+6vqo_P_A_E,Random-5,0.35714285714285715,0.2857142857142857
+6vqo_P_A_E,Length-matched random,0.35714285714285715,0.2857142857142857
+6vqo_P_A_E,All CDR3,1.0,0.2857142857142857
+6vqo_P_A_E,Central five,0.75,0.6
+6vqo_P_A_E,ImmuneLLM,0.75,0.6
+6vqo_P_A_E,ImmuneLLM (invalid citations penalized),0.75,0.6
+6zkz_C_A_E,Random-5,0.3125,0.0625
+6zkz_C_A_E,Length-matched random,0.3125,0.0625
+6zkz_C_A_E,All CDR3,1.0,0.0625
+6zkz_C_A_E,Central five,1.0,0.2
+6zkz_C_A_E,ImmuneLLM,1.0,0.2
+6zkz_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.2
+4qrp_C_A_E,Random-5,0.3333333333333333,0.3333333333333333
+4qrp_C_A_E,Length-matched random,0.4666666666666667,0.3333333333333333
+4qrp_C_A_E,All CDR3,1.0,0.3333333333333333
+4qrp_C_A_E,Central five,0.8,0.8
+4qrp_C_A_E,ImmuneLLM,0.8,0.5714285714285714
+4qrp_C_A_E,ImmuneLLM (invalid citations penalized),0.8,0.5714285714285714
+6tmo_C_A_E,Random-5,0.3333333333333333,0.4
+6tmo_C_A_E,Length-matched random,0.26666666666666666,0.4
+6tmo_C_A_E,All CDR3,1.0,0.4
+6tmo_C_A_E,Central five,0.8333333333333334,1.0
+6tmo_C_A_E,ImmuneLLM,0.6666666666666666,1.0
+6tmo_C_A_E,ImmuneLLM (invalid citations penalized),0.6666666666666666,1.0
+5wkf_C_A_E,Random-5,0.3333333333333333,0.4
+5wkf_C_A_E,Length-matched random,0.3333333333333333,0.4
+5wkf_C_A_E,All CDR3,1.0,0.4
+5wkf_C_A_E,Central five,0.6666666666666666,0.8
+5wkf_C_A_E,ImmuneLLM,0.6666666666666666,0.8
+5wkf_C_A_E,ImmuneLLM (invalid citations penalized),0.6666666666666666,0.8
+5d2n_I_A_E,Random-5,0.3125,0.4375
+5d2n_I_A_E,Length-matched random,0.6875,0.4375
+5d2n_I_A_E,All CDR3,1.0,0.4375
+5d2n_I_A_E,Central five,0.7142857142857143,1.0
+5d2n_I_A_E,ImmuneLLM,0.8571428571428571,0.5454545454545454
+5d2n_I_A_E,ImmuneLLM (invalid citations penalized),0.8571428571428571,0.5454545454545454
+6mtm_C_A_E,Random-5,0.35714285714285715,0.14285714285714285
+6mtm_C_A_E,Length-matched random,0.5,0.14285714285714285
+6mtm_C_A_E,All CDR3,1.0,0.14285714285714285
+6mtm_C_A_E,Central five,1.0,0.4
+6mtm_C_A_E,ImmuneLLM,0.5,0.14285714285714285
+6mtm_C_A_E,ImmuneLLM (invalid citations penalized),0.5,0.125
+5bs0_C_A_E,Random-5,0.38461538461538464,0.3076923076923077
+5bs0_C_A_E,Length-matched random,0.38461538461538464,0.3076923076923077
+5bs0_C_A_E,All CDR3,1.0,0.3076923076923077
+5bs0_C_A_E,Central five,1.0,0.8
+5bs0_C_A_E,ImmuneLLM,1.0,0.8
+5bs0_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.8
+6eqb_C_A_E,Random-5,0.3333333333333333,0.4
+6eqb_C_A_E,Length-matched random,0.6,0.4
+6eqb_C_A_E,All CDR3,1.0,0.4
+6eqb_C_A_E,Central five,0.8333333333333334,1.0
+6eqb_C_A_E,ImmuneLLM,0.8333333333333334,0.5555555555555556
+6eqb_C_A_E,ImmuneLLM (invalid citations penalized),0.8333333333333334,0.5555555555555556
+5e6i_E_C_B,Random-5,0.38461538461538464,0.15384615384615385
+5e6i_E_C_B,Length-matched random,0.3076923076923077,0.15384615384615385
+5e6i_E_C_B,All CDR3,1.0,0.15384615384615385
+5e6i_E_C_B,Central five,1.0,0.4
+5e6i_E_C_B,ImmuneLLM,1.0,0.5
+5e6i_E_C_B,ImmuneLLM (invalid citations penalized),1.0,0.5
+3kps_C_A_E,Random-5,0.38461538461538464,0.3076923076923077
+3kps_C_A_E,Length-matched random,0.3076923076923077,0.3076923076923077
+3kps_C_A_E,All CDR3,1.0,0.3076923076923077
+3kps_C_A_E,Central five,1.0,0.8
+3kps_C_A_E,ImmuneLLM,1.0,1.0
+3kps_C_A_E,ImmuneLLM (invalid citations penalized),1.0,1.0
+7ow5_C_A_E,Random-5,0.3125,0.3125
+7ow5_C_A_E,Length-matched random,0.25,0.3125
+7ow5_C_A_E,All CDR3,1.0,0.3125
+7ow5_C_A_E,Central five,0.6,0.6
+7ow5_C_A_E,ImmuneLLM,0.6,0.75
+7ow5_C_A_E,ImmuneLLM (invalid citations penalized),0.6,0.75
+5c09_C_A_E,Random-5,0.3125,0.0625
+5c09_C_A_E,Length-matched random,0.25,0.0625
+5c09_C_A_E,All CDR3,1.0,0.0625
+5c09_C_A_E,Central five,1.0,0.2
+5c09_C_A_E,ImmuneLLM,0.0,0.0
+5c09_C_A_E,ImmuneLLM (invalid citations penalized),0.0,0.0
+4prh_C_A_E,Random-5,0.4166666666666667,0.25
+4prh_C_A_E,Length-matched random,0.4166666666666667,0.25
+4prh_C_A_E,All CDR3,1.0,0.25
+4prh_C_A_E,Central five,1.0,0.6
+4prh_C_A_E,ImmuneLLM,0.6666666666666666,0.4
+4prh_C_A_E,ImmuneLLM (invalid citations penalized),0.6666666666666666,0.4
+1qrn_C_A_E,Random-5,0.3125,0.4375
+1qrn_C_A_E,Length-matched random,0.4375,0.4375
+1qrn_C_A_E,All CDR3,1.0,0.4375
+1qrn_C_A_E,Central five,0.7142857142857143,1.0
+1qrn_C_A_E,ImmuneLLM,0.7142857142857143,0.7142857142857143
+1qrn_C_A_E,ImmuneLLM (invalid citations penalized),0.7142857142857143,0.7142857142857143
+2bnq_C_A_E,Random-5,0.35714285714285715,0.35714285714285715
+2bnq_C_A_E,Length-matched random,0.5,0.35714285714285715
+2bnq_C_A_E,All CDR3,1.0,0.35714285714285715
+2bnq_C_A_E,Central five,0.8,0.8
+2bnq_C_A_E,ImmuneLLM,0.8,0.5714285714285714
+2bnq_C_A_E,ImmuneLLM (invalid citations penalized),0.8,0.5714285714285714
+5c0a_C_A_E,Random-5,0.3125,0.125
+5c0a_C_A_E,Length-matched random,0.3125,0.125
+5c0a_C_A_E,All CDR3,1.0,0.125
+5c0a_C_A_E,Central five,1.0,0.4
+5c0a_C_A_E,ImmuneLLM,1.0,0.4
+5c0a_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.4
+7n2n_C_A_F,Random-5,0.3333333333333333,0.26666666666666666
+7n2n_C_A_F,Length-matched random,0.3333333333333333,0.26666666666666666
+7n2n_C_A_F,All CDR3,1.0,0.26666666666666666
+7n2n_C_A_F,Central five,1.0,0.8
+7n2n_C_A_F,ImmuneLLM,1.0,0.8
+7n2n_C_A_F,ImmuneLLM (invalid citations penalized),1.0,0.8
+5yxu_I_C_B,Random-5,0.4166666666666667,0.25
+5yxu_I_C_B,Length-matched random,0.6666666666666666,0.25
+5yxu_I_C_B,All CDR3,1.0,0.25
+5yxu_I_C_B,Central five,1.0,0.6
+5yxu_I_C_B,ImmuneLLM,1.0,0.375
+5yxu_I_C_B,ImmuneLLM (invalid citations penalized),1.0,0.2727272727272727
+8gvb_P_H_B,Random-5,0.3333333333333333,0.2
+8gvb_P_H_B,Length-matched random,0.3333333333333333,0.2
+8gvb_P_H_B,All CDR3,1.0,0.2
+8gvb_P_H_B,Central five,1.0,0.6
+8gvb_P_H_B,ImmuneLLM,1.0,0.6
+8gvb_P_H_B,ImmuneLLM (invalid citations penalized),1.0,0.6
+5d2l_Q_A_J,Random-5,0.35714285714285715,0.2857142857142857
+5d2l_Q_A_J,Length-matched random,0.0,0.0
+5d2l_Q_A_J,All CDR3,1.0,0.2857142857142857
+5d2l_Q_A_J,Central five,1.0,0.8
+5d2l_Q_A_J,ImmuneLLM,0.0,0.0
+5d2l_Q_A_J,ImmuneLLM (invalid citations penalized),0.0,0.0
+5nmg_C_A_E,Random-5,0.38461538461538464,0.23076923076923078
+5nmg_C_A_E,Length-matched random,0.46153846153846156,0.23076923076923078
+5nmg_C_A_E,All CDR3,1.0,0.23076923076923078
+5nmg_C_A_E,Central five,1.0,0.6
+5nmg_C_A_E,ImmuneLLM,1.0,0.5
+5nmg_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.5
+5hho_C_A_E,Random-5,0.38461538461538464,0.3076923076923077
+5hho_C_A_E,Length-matched random,0.5384615384615384,0.3076923076923077
+5hho_C_A_E,All CDR3,1.0,0.3076923076923077
+5hho_C_A_E,Central five,1.0,0.8
+5hho_C_A_E,ImmuneLLM,1.0,0.5714285714285714
+5hho_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.4444444444444444
+1qse_C_A_E,Random-5,0.3125,0.5
+1qse_C_A_E,Length-matched random,0.5625,0.5
+1qse_C_A_E,All CDR3,1.0,0.5
+1qse_C_A_E,Central five,0.625,1.0
+1qse_C_A_E,ImmuneLLM,0.625,0.5555555555555556
+1qse_C_A_E,ImmuneLLM (invalid citations penalized),0.625,0.5555555555555556
+3sjv_C_A_E,Random-5,0.38461538461538464,0.38461538461538464
+3sjv_C_A_E,Length-matched random,0.3076923076923077,0.38461538461538464
+3sjv_C_A_E,All CDR3,1.0,0.38461538461538464
+3sjv_C_A_E,Central five,0.8,0.8
+3sjv_C_A_E,ImmuneLLM,0.6,0.75
+3sjv_C_A_E,ImmuneLLM (invalid citations penalized),0.6,0.75
+8gvi_P_H_B,Random-5,0.3333333333333333,0.26666666666666666
+8gvi_P_H_B,Length-matched random,0.3333333333333333,0.26666666666666666
+8gvi_P_H_B,All CDR3,1.0,0.26666666666666666
+8gvi_P_H_B,Central five,1.0,0.8
+8gvi_P_H_B,ImmuneLLM,1.0,0.8
+8gvi_P_H_B,ImmuneLLM (invalid citations penalized),1.0,0.8
+6bj8_C_A_H,Random-5,0.3333333333333333,0.4
+6bj8_C_A_H,Length-matched random,0.4,0.4
+6bj8_C_A_H,All CDR3,1.0,0.4
+6bj8_C_A_H,Central five,0.5,0.6
+6bj8_C_A_H,ImmuneLLM,0.6666666666666666,0.6666666666666666
+6bj8_C_A_H,ImmuneLLM (invalid citations penalized),0.6666666666666666,0.6666666666666666
+7qpj_E_C_B,Random-5,0.45454545454545453,0.2727272727272727
+7qpj_E_C_B,Length-matched random,0.2727272727272727,0.2727272727272727
+7qpj_E_C_B,All CDR3,1.0,0.2727272727272727
+7qpj_E_C_B,Central five,1.0,0.6
+7qpj_E_C_B,ImmuneLLM,0.6666666666666666,0.6666666666666666
+7qpj_E_C_B,ImmuneLLM (invalid citations penalized),0.6666666666666666,0.6666666666666666
+3vxm_C_A_E,Random-5,0.35714285714285715,0.42857142857142855
+3vxm_C_A_E,Length-matched random,0.35714285714285715,0.42857142857142855
+3vxm_C_A_E,All CDR3,1.0,0.42857142857142855
+3vxm_C_A_E,Central five,0.8333333333333334,1.0
+3vxm_C_A_E,ImmuneLLM,0.6666666666666666,0.8
+3vxm_C_A_E,ImmuneLLM (invalid citations penalized),0.6666666666666666,0.8
+6eqa_C_A_E,Random-5,0.3333333333333333,0.4666666666666667
+6eqa_C_A_E,Length-matched random,0.2,0.4666666666666667
+6eqa_C_A_E,All CDR3,1.0,0.4666666666666667
+6eqa_C_A_E,Central five,0.7142857142857143,1.0
+6eqa_C_A_E,ImmuneLLM,0.42857142857142855,1.0
+6eqa_C_A_E,ImmuneLLM (invalid citations penalized),0.42857142857142855,0.6
+6bj3_C_A_H,Random-5,0.3333333333333333,0.4
+6bj3_C_A_H,Length-matched random,0.6666666666666666,0.4
+6bj3_C_A_H,All CDR3,1.0,0.4
+6bj3_C_A_H,Central five,0.5,0.6
+6bj3_C_A_H,ImmuneLLM,0.8333333333333334,0.5
+6bj3_C_A_H,ImmuneLLM (invalid citations penalized),0.8333333333333334,0.5
+1qsf_C_A_E,Random-5,0.3125,0.25
+1qsf_C_A_E,Length-matched random,0.625,0.25
+1qsf_C_A_E,All CDR3,1.0,0.25
+1qsf_C_A_E,Central five,0.75,0.6
+1qsf_C_A_E,ImmuneLLM,0.75,0.3
+1qsf_C_A_E,ImmuneLLM (invalid citations penalized),0.75,0.3
+1oga_C_A_E,Random-5,0.38461538461538464,0.23076923076923078
+1oga_C_A_E,Length-matched random,0.0,0.0
+1oga_C_A_E,All CDR3,1.0,0.23076923076923078
+1oga_C_A_E,Central five,1.0,0.6
+1oga_C_A_E,ImmuneLLM,0.0,0.0
+1oga_C_A_E,ImmuneLLM (invalid citations penalized),0.0,0.0
+2gj6_C_A_E,Random-5,0.3125,0.375
+2gj6_C_A_E,Length-matched random,0.5625,0.375
+2gj6_C_A_E,All CDR3,1.0,0.375
+2gj6_C_A_E,Central five,0.6666666666666666,0.8
+2gj6_C_A_E,ImmuneLLM,0.5,0.3333333333333333
+2gj6_C_A_E,ImmuneLLM (invalid citations penalized),0.5,0.3333333333333333
+7n2q_C_A_F,Random-5,0.3333333333333333,0.3333333333333333
+7n2q_C_A_F,Length-matched random,0.3333333333333333,0.3333333333333333
+7n2q_C_A_F,All CDR3,1.0,0.3333333333333333
+7n2q_C_A_F,Central five,1.0,1.0
+7n2q_C_A_F,ImmuneLLM,0.8,0.8
+7n2q_C_A_F,ImmuneLLM (invalid citations penalized),0.8,0.8
+6r2l_C_A_E,Random-5,0.2777777777777778,0.2777777777777778
+6r2l_C_A_E,Length-matched random,0.2777777777777778,0.2777777777777778
+6r2l_C_A_E,All CDR3,1.0,0.2777777777777778
+6r2l_C_A_E,Central five,0.6,0.6
+6r2l_C_A_E,ImmuneLLM,0.6,0.6
+6r2l_C_A_E,ImmuneLLM (invalid citations penalized),0.6,0.6
+3qdg_C_A_E,Random-5,0.38461538461538464,0.38461538461538464
+3qdg_C_A_E,Length-matched random,0.38461538461538464,0.38461538461538464
+3qdg_C_A_E,All CDR3,1.0,0.38461538461538464
+3qdg_C_A_E,Central five,1.0,1.0
+3qdg_C_A_E,ImmuneLLM,1.0,1.0
+3qdg_C_A_E,ImmuneLLM (invalid citations penalized),1.0,1.0
+8cx4_C_A_F,Random-5,0.3333333333333333,0.26666666666666666
+8cx4_C_A_F,Length-matched random,0.06666666666666667,0.26666666666666666
+8cx4_C_A_F,All CDR3,1.0,0.26666666666666666
+8cx4_C_A_F,Central five,1.0,0.8
+8cx4_C_A_F,ImmuneLLM,0.25,1.0
+8cx4_C_A_F,ImmuneLLM (invalid citations penalized),0.25,0.1111111111111111
+7n2s_C_A_F,Random-5,0.3333333333333333,0.26666666666666666
+7n2s_C_A_F,Length-matched random,0.4,0.26666666666666666
+7n2s_C_A_F,All CDR3,1.0,0.26666666666666666
+7n2s_C_A_F,Central five,1.0,0.8
+7n2s_C_A_F,ImmuneLLM,1.0,0.6666666666666666
+7n2s_C_A_F,ImmuneLLM (invalid citations penalized),1.0,0.6666666666666666
+4qok_C_A_E,Random-5,0.3333333333333333,0.3333333333333333
+4qok_C_A_E,Length-matched random,0.6666666666666666,0.3333333333333333
+4qok_C_A_E,All CDR3,1.0,0.3333333333333333
+4qok_C_A_E,Central five,1.0,1.0
+4qok_C_A_E,ImmuneLLM,0.8,0.4
+4qok_C_A_E,ImmuneLLM (invalid citations penalized),0.8,0.4
+5c08_C_A_E,Random-5,0.3125,0.0625
+5c08_C_A_E,Length-matched random,0.5625,0.0625
+5c08_C_A_E,All CDR3,1.0,0.0625
+5c08_C_A_E,Central five,1.0,0.2
+5c08_C_A_E,ImmuneLLM,1.0,0.1111111111111111
+5c08_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.1111111111111111
+3hg1_C_A_E,Random-5,0.3333333333333333,0.4
+3hg1_C_A_E,Length-matched random,0.6666666666666666,0.4
+3hg1_C_A_E,All CDR3,1.0,0.4
+3hg1_C_A_E,Central five,0.8333333333333334,1.0
+3hg1_C_A_E,ImmuneLLM,0.8333333333333334,0.5
+3hg1_C_A_E,ImmuneLLM (invalid citations penalized),0.8333333333333334,0.5
+4mnq_C_A_E,Random-5,0.4166666666666667,0.25
+4mnq_C_A_E,Length-matched random,0.5833333333333334,0.25
+4mnq_C_A_E,All CDR3,1.0,0.25
+4mnq_C_A_E,Central five,1.0,0.6
+4mnq_C_A_E,ImmuneLLM,1.0,0.42857142857142855
+4mnq_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.42857142857142855
+4eup_C_A_J,Random-5,0.35714285714285715,0.42857142857142855
+4eup_C_A_J,Length-matched random,0.35714285714285715,0.42857142857142855
+4eup_C_A_J,All CDR3,1.0,0.42857142857142855
+4eup_C_A_J,Central five,0.8333333333333334,1.0
+4eup_C_A_J,ImmuneLLM,0.6666666666666666,0.8
+4eup_C_A_J,ImmuneLLM (invalid citations penalized),0.6666666666666666,0.8
+7n1e_C_A_E,Random-5,0.3125,0.3125
+7n1e_C_A_E,Length-matched random,0.25,0.3125
+7n1e_C_A_E,All CDR3,1.0,0.3125
+7n1e_C_A_E,Central five,0.8,0.8
+7n1e_C_A_E,ImmuneLLM,0.6,0.75
+7n1e_C_A_E,ImmuneLLM (invalid citations penalized),0.6,0.75
+3qeq_C_A_E,Random-5,0.35714285714285715,0.42857142857142855
+3qeq_C_A_E,Length-matched random,0.42857142857142855,0.42857142857142855
+3qeq_C_A_E,All CDR3,1.0,0.42857142857142855
+3qeq_C_A_E,Central five,0.8333333333333334,1.0
+3qeq_C_A_E,ImmuneLLM,0.8333333333333334,0.8333333333333334
+3qeq_C_A_E,ImmuneLLM (invalid citations penalized),0.8333333333333334,0.8333333333333334
+5w1w_C_A_E,Random-5,0.29411764705882354,0.17647058823529413
+5w1w_C_A_E,Length-matched random,0.47058823529411764,0.17647058823529413
+5w1w_C_A_E,All CDR3,1.0,0.17647058823529413
+5w1w_C_A_E,Central five,0.3333333333333333,0.2
+5w1w_C_A_E,ImmuneLLM,0.3333333333333333,0.125
+5w1w_C_A_E,ImmuneLLM (invalid citations penalized),0.3333333333333333,0.125
+3vxr_C_A_E,Random-5,0.38461538461538464,0.46153846153846156
+3vxr_C_A_E,Length-matched random,0.3076923076923077,0.46153846153846156
+3vxr_C_A_E,All CDR3,1.0,0.46153846153846156
+3vxr_C_A_E,Central five,0.8333333333333334,1.0
+3vxr_C_A_E,ImmuneLLM,0.5,0.75
+3vxr_C_A_E,ImmuneLLM (invalid citations penalized),0.5,0.75
+7nmg_C_A_E,Random-5,0.45454545454545453,0.2727272727272727
+7nmg_C_A_E,Length-matched random,0.36363636363636365,0.2727272727272727
+7nmg_C_A_E,All CDR3,1.0,0.2727272727272727
+7nmg_C_A_E,Central five,1.0,0.6
+7nmg_C_A_E,ImmuneLLM,1.0,0.75
+7nmg_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.75
+5isz_C_A_E,Random-5,0.38461538461538464,0.23076923076923078
+5isz_C_A_E,Length-matched random,0.5384615384615384,0.23076923076923078
+5isz_C_A_E,All CDR3,1.0,0.23076923076923078
+5isz_C_A_E,Central five,1.0,0.6
+5isz_C_A_E,ImmuneLLM,1.0,0.42857142857142855
+5isz_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.42857142857142855
+2vlr_C_A_E,Random-5,0.38461538461538464,0.23076923076923078
+2vlr_C_A_E,Length-matched random,0.0,0.0
+2vlr_C_A_E,All CDR3,1.0,0.23076923076923078
+2vlr_C_A_E,Central five,1.0,0.6
+2vlr_C_A_E,ImmuneLLM,0.0,0.0
+2vlr_C_A_E,ImmuneLLM (invalid citations penalized),0.0,0.0
+6rsy_C_A_E,Random-5,0.35714285714285715,0.2857142857142857
+6rsy_C_A_E,Length-matched random,0.35714285714285715,0.2857142857142857
+6rsy_C_A_E,All CDR3,1.0,0.2857142857142857
+6rsy_C_A_E,Central five,0.75,0.6
+6rsy_C_A_E,ImmuneLLM,1.0,0.8
+6rsy_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.8
+1mi5_C_A_E,Random-5,0.38461538461538464,0.23076923076923078
+1mi5_C_A_E,Length-matched random,0.3076923076923077,0.23076923076923078
+1mi5_C_A_E,All CDR3,1.0,0.23076923076923078
+1mi5_C_A_E,Central five,1.0,0.6
+1mi5_C_A_E,ImmuneLLM,1.0,0.75
+1mi5_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.75
+3vxs_C_A_E,Random-5,0.38461538461538464,0.38461538461538464
+3vxs_C_A_E,Length-matched random,0.46153846153846156,0.38461538461538464
+3vxs_C_A_E,All CDR3,1.0,0.38461538461538464
+3vxs_C_A_E,Central five,1.0,1.0
+3vxs_C_A_E,ImmuneLLM,1.0,0.8333333333333334
+3vxs_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.5
+8gvg_P_H_B,Random-5,0.3333333333333333,0.2
+8gvg_P_H_B,Length-matched random,0.6,0.2
+8gvg_P_H_B,All CDR3,1.0,0.2
+8gvg_P_H_B,Central five,1.0,0.6
+8gvg_P_H_B,ImmuneLLM,1.0,0.3333333333333333
+8gvg_P_H_B,ImmuneLLM (invalid citations penalized),1.0,0.3333333333333333
+4qrr_P_A_E,Random-5,0.3333333333333333,0.2
+4qrr_P_A_E,Length-matched random,0.4666666666666667,0.2
+4qrr_P_A_E,All CDR3,1.0,0.2
+4qrr_P_A_E,Central five,1.0,0.6
+4qrr_P_A_E,ImmuneLLM,1.0,0.42857142857142855
+4qrr_P_A_E,ImmuneLLM (invalid citations penalized),1.0,0.42857142857142855
+5hhm_C_A_E,Random-5,0.38461538461538464,0.23076923076923078
+5hhm_C_A_E,Length-matched random,0.5384615384615384,0.23076923076923078
+5hhm_C_A_E,All CDR3,1.0,0.23076923076923078
+5hhm_C_A_E,Central five,1.0,0.6
+5hhm_C_A_E,ImmuneLLM,1.0,0.42857142857142855
+5hhm_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.42857142857142855
+5c0b_C_A_E,Random-5,0.3125,0.0625
+5c0b_C_A_E,Length-matched random,0.3125,0.0625
+5c0b_C_A_E,All CDR3,1.0,0.0625
+5c0b_C_A_E,Central five,1.0,0.2
+5c0b_C_A_E,ImmuneLLM,1.0,0.2
+5c0b_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.2
+7pb2_C_A_E,Random-5,0.3125,0.3125
+7pb2_C_A_E,Length-matched random,0.25,0.3125
+7pb2_C_A_E,All CDR3,1.0,0.3125
+7pb2_C_A_E,Central five,0.8,0.8
+7pb2_C_A_E,ImmuneLLM,0.8,1.0
+7pb2_C_A_E,ImmuneLLM (invalid citations penalized),0.8,0.8
+6rpa_C_A_E,Random-5,0.35714285714285715,0.35714285714285715
+6rpa_C_A_E,Length-matched random,0.5714285714285714,0.35714285714285715
+6rpa_C_A_E,All CDR3,1.0,0.35714285714285715
+6rpa_C_A_E,Central five,0.8,0.8
+6rpa_C_A_E,ImmuneLLM,0.8,0.5
+6rpa_C_A_E,ImmuneLLM (invalid citations penalized),0.8,0.5
+5c0c_H_F_E,Random-5,0.3125,0.125
+5c0c_H_F_E,Length-matched random,0.5,0.125
+5c0c_H_F_E,All CDR3,1.0,0.125
+5c0c_H_F_E,Central five,1.0,0.4
+5c0c_H_F_E,ImmuneLLM,1.0,0.25
+5c0c_H_F_E,ImmuneLLM (invalid citations penalized),1.0,0.25
+6d78_C_A_E,Random-5,0.38461538461538464,0.38461538461538464
+6d78_C_A_E,Length-matched random,0.46153846153846156,0.38461538461538464
+6d78_C_A_E,All CDR3,1.0,0.38461538461538464
+6d78_C_A_E,Central five,1.0,1.0
+6d78_C_A_E,ImmuneLLM,1.0,0.8333333333333334
+6d78_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.8333333333333334
+6vrm_P_A_E,Random-5,0.3125,0.5
+6vrm_P_A_E,Length-matched random,0.5,0.5
+6vrm_P_A_E,All CDR3,1.0,0.5
+6vrm_P_A_E,Central five,0.5,0.8
+6vrm_P_A_E,ImmuneLLM,0.875,0.875
+6vrm_P_A_E,ImmuneLLM (invalid citations penalized),0.875,0.875
+6zkx_C_A_E,Random-5,0.3125,0.0625
+6zkx_C_A_E,Length-matched random,0.4375,0.0625
+6zkx_C_A_E,All CDR3,1.0,0.0625
+6zkx_C_A_E,Central five,1.0,0.2
+6zkx_C_A_E,ImmuneLLM,1.0,0.14285714285714285
+6zkx_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.14285714285714285
+5brz_C_A_E,Random-5,0.38461538461538464,0.23076923076923078
+5brz_C_A_E,Length-matched random,0.38461538461538464,0.23076923076923078
+5brz_C_A_E,All CDR3,1.0,0.23076923076923078
+5brz_C_A_E,Central five,1.0,0.6
+5brz_C_A_E,ImmuneLLM,1.0,0.6
+5brz_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.6
+3o4l_C_A_E,Random-5,0.38461538461538464,0.46153846153846156
+3o4l_C_A_E,Length-matched random,0.46153846153846156,0.46153846153846156
+3o4l_C_A_E,All CDR3,1.0,0.46153846153846156
+3o4l_C_A_E,Central five,0.8333333333333334,1.0
+3o4l_C_A_E,ImmuneLLM,1.0,1.0
+3o4l_C_A_E,ImmuneLLM (invalid citations penalized),1.0,1.0
+5nme_C_A_E,Random-5,0.38461538461538464,0.23076923076923078
+5nme_C_A_E,Length-matched random,0.38461538461538464,0.23076923076923078
+5nme_C_A_E,All CDR3,1.0,0.23076923076923078
+5nme_C_A_E,Central five,1.0,0.6
+5nme_C_A_E,ImmuneLLM,1.0,0.6
+5nme_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.6
+5euo_J_A_F,Random-5,0.38461538461538464,0.23076923076923078
+5euo_J_A_F,Length-matched random,0.6153846153846154,0.23076923076923078
+5euo_J_A_F,All CDR3,1.0,0.23076923076923078
+5euo_J_A_F,Central five,1.0,0.6
+5euo_J_A_F,ImmuneLLM,1.0,0.375
+5euo_J_A_F,ImmuneLLM (invalid citations penalized),1.0,0.375
+6dkp_C_A_E,Random-5,0.38461538461538464,0.3076923076923077
+6dkp_C_A_E,Length-matched random,0.46153846153846156,0.3076923076923077
+6dkp_C_A_E,All CDR3,1.0,0.3076923076923077
+6dkp_C_A_E,Central five,1.0,0.8
+6dkp_C_A_E,ImmuneLLM,1.0,0.6666666666666666
+6dkp_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.6666666666666666
+6amu_C_A_E,Random-5,0.38461538461538464,0.38461538461538464
+6amu_C_A_E,Length-matched random,0.46153846153846156,0.38461538461538464
+6amu_C_A_E,All CDR3,1.0,0.38461538461538464
+6amu_C_A_E,Central five,1.0,1.0
+6amu_C_A_E,ImmuneLLM,1.0,0.8333333333333334
+6amu_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.8333333333333334
+5eu6_C_A_E,Random-5,0.35714285714285715,0.35714285714285715
+5eu6_C_A_E,Length-matched random,0.42857142857142855,0.35714285714285715
+5eu6_C_A_E,All CDR3,1.0,0.35714285714285715
+5eu6_C_A_E,Central five,1.0,1.0
+5eu6_C_A_E,ImmuneLLM,1.0,0.8333333333333334
+5eu6_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.8333333333333334
+3h9s_C_A_E,Random-5,0.3125,0.3125
+3h9s_C_A_E,Length-matched random,0.5625,0.3125
+3h9s_C_A_E,All CDR3,1.0,0.3125
+3h9s_C_A_E,Central five,0.8,0.8
+3h9s_C_A_E,ImmuneLLM,0.8,0.4444444444444444
+3h9s_C_A_E,ImmuneLLM (invalid citations penalized),0.8,0.4444444444444444
+4prp_C_A_E,Random-5,0.4166666666666667,0.25
+4prp_C_A_E,Length-matched random,0.6666666666666666,0.25
+4prp_C_A_E,All CDR3,1.0,0.25
+4prp_C_A_E,Central five,1.0,0.6
+4prp_C_A_E,ImmuneLLM,0.6666666666666666,0.25
+4prp_C_A_E,ImmuneLLM (invalid citations penalized),0.6666666666666666,0.25
+5nmf_C_A_E,Random-5,0.38461538461538464,0.23076923076923078
+5nmf_C_A_E,Length-matched random,0.38461538461538464,0.23076923076923078
+5nmf_C_A_E,All CDR3,1.0,0.23076923076923078
+5nmf_C_A_E,Central five,1.0,0.6
+5nmf_C_A_E,ImmuneLLM,1.0,0.6
+5nmf_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.6
+4g9f_C_A_E,Random-5,0.35714285714285715,0.35714285714285715
+4g9f_C_A_E,Length-matched random,0.42857142857142855,0.35714285714285715
+4g9f_C_A_E,All CDR3,1.0,0.35714285714285715
+4g9f_C_A_E,Central five,0.8,0.8
+4g9f_C_A_E,ImmuneLLM,0.8,0.6666666666666666
+4g9f_C_A_E,ImmuneLLM (invalid citations penalized),0.8,0.6666666666666666
+7n2o_C_A_F,Random-5,0.3333333333333333,0.26666666666666666
+7n2o_C_A_F,Length-matched random,0.4,0.26666666666666666
+7n2o_C_A_F,All CDR3,1.0,0.26666666666666666
+7n2o_C_A_F,Central five,1.0,0.8
+7n2o_C_A_F,ImmuneLLM,1.0,0.6666666666666666
+7n2o_C_A_F,ImmuneLLM (invalid citations penalized),1.0,0.6666666666666666
+5tez_C_A_J,Random-5,0.35714285714285715,0.14285714285714285
+5tez_C_A_J,Length-matched random,0.42857142857142855,0.14285714285714285
+5tez_C_A_J,All CDR3,1.0,0.14285714285714285
+5tez_C_A_J,Central five,1.0,0.4
+5tez_C_A_J,ImmuneLLM,1.0,0.3333333333333333
+5tez_C_A_J,ImmuneLLM (invalid citations penalized),1.0,0.2222222222222222
+6zkw_C_A_E,Random-5,0.3125,0.0625
+6zkw_C_A_E,Length-matched random,0.25,0.0625
+6zkw_C_A_E,All CDR3,1.0,0.0625
+6zkw_C_A_E,Central five,1.0,0.2
+6zkw_C_A_E,ImmuneLLM,1.0,0.25
+6zkw_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.25
+4ftv_C_A_E,Random-5,0.3125,0.5
+4ftv_C_A_E,Length-matched random,0.375,0.5
+4ftv_C_A_E,All CDR3,1.0,0.5
+4ftv_C_A_E,Central five,0.625,1.0
+4ftv_C_A_E,ImmuneLLM,0.625,0.8333333333333334
+4ftv_C_A_E,ImmuneLLM (invalid citations penalized),0.625,0.8333333333333334
+6vrn_P_A_E,Random-5,0.3333333333333333,0.2
+6vrn_P_A_E,Length-matched random,0.4,0.2
+6vrn_P_A_E,All CDR3,1.0,0.2
+6vrn_P_A_E,Central five,1.0,0.6
+6vrn_P_A_E,ImmuneLLM,1.0,0.5
+6vrn_P_A_E,ImmuneLLM (invalid citations penalized),1.0,0.5
+2esv_P_A_E,Random-5,0.4166666666666667,0.25
+2esv_P_A_E,Length-matched random,0.6666666666666666,0.25
+2esv_P_A_E,All CDR3,1.0,0.25
+2esv_P_A_E,Central five,1.0,0.6
+2esv_P_A_E,ImmuneLLM,1.0,0.375
+2esv_P_A_E,ImmuneLLM (invalid citations penalized),1.0,0.375
+4jfd_C_A_E,Random-5,0.3333333333333333,0.4
+4jfd_C_A_E,Length-matched random,0.2,0.4
+4jfd_C_A_E,All CDR3,1.0,0.4
+4jfd_C_A_E,Central five,0.8333333333333334,1.0
+4jfd_C_A_E,ImmuneLLM,0.5,1.0
+4jfd_C_A_E,ImmuneLLM (invalid citations penalized),0.5,1.0
+6tro_C_A_E,Random-5,0.29411764705882354,0.4117647058823529
+6tro_C_A_E,Length-matched random,0.29411764705882354,0.4117647058823529
+6tro_C_A_E,All CDR3,1.0,0.4117647058823529
+6tro_C_A_E,Central five,0.7142857142857143,1.0
+6tro_C_A_E,ImmuneLLM,0.7142857142857143,1.0
+6tro_C_A_E,ImmuneLLM (invalid citations penalized),0.7142857142857143,1.0
+7n2p_C_A_F,Random-5,0.3333333333333333,0.3333333333333333
+7n2p_C_A_F,Length-matched random,0.3333333333333333,0.3333333333333333
+7n2p_C_A_F,All CDR3,1.0,0.3333333333333333
+7n2p_C_A_F,Central five,1.0,1.0
+7n2p_C_A_F,ImmuneLLM,0.8,0.8
+7n2p_C_A_F,ImmuneLLM (invalid citations penalized),0.8,0.8
+7r80_E_C_B,Random-5,0.3333333333333333,0.2
+7r80_E_C_B,Length-matched random,0.4666666666666667,0.2
+7r80_E_C_B,All CDR3,1.0,0.2
+7r80_E_C_B,Central five,1.0,0.6
+7r80_E_C_B,ImmuneLLM,1.0,0.42857142857142855
+7r80_E_C_B,ImmuneLLM (invalid citations penalized),1.0,0.3333333333333333
+1bd2_C_A_E,Random-5,0.3333333333333333,0.4
+1bd2_C_A_E,Length-matched random,0.3333333333333333,0.4
+1bd2_C_A_E,All CDR3,1.0,0.4
+1bd2_C_A_E,Central five,0.6666666666666666,0.8
+1bd2_C_A_E,ImmuneLLM,0.16666666666666666,0.2
+1bd2_C_A_E,ImmuneLLM (invalid citations penalized),0.16666666666666666,0.2
+7phr_P_H_B,Random-5,0.38461538461538464,0.38461538461538464
+7phr_P_H_B,Length-matched random,0.6153846153846154,0.38461538461538464
+7phr_P_H_B,All CDR3,1.0,0.38461538461538464
+7phr_P_H_B,Central five,1.0,1.0
+7phr_P_H_B,ImmuneLLM,1.0,0.625
+7phr_P_H_B,ImmuneLLM (invalid citations penalized),1.0,0.625
+3ffc_C_A_E,Random-5,0.2777777777777778,0.2222222222222222
+3ffc_C_A_E,Length-matched random,0.3333333333333333,0.2222222222222222
+3ffc_C_A_E,All CDR3,1.0,0.2222222222222222
+3ffc_C_A_E,Central five,0.25,0.2
+3ffc_C_A_E,ImmuneLLM,0.5,0.3333333333333333
+3ffc_C_A_E,ImmuneLLM (invalid citations penalized),0.5,0.25
+4jry_C_A_E,Random-5,0.35714285714285715,0.5
+4jry_C_A_E,Length-matched random,0.6428571428571429,0.5
+4jry_C_A_E,All CDR3,1.0,0.5
+4jry_C_A_E,Central five,0.7142857142857143,1.0
+4jry_C_A_E,ImmuneLLM,1.0,0.7777777777777778
+4jry_C_A_E,ImmuneLLM (invalid citations penalized),1.0,0.7777777777777778
+7n2r_C_A_F,Random-5,0.3333333333333333,0.3333333333333333
+7n2r_C_A_F,Length-matched random,0.4666666666666667,0.3333333333333333
+7n2r_C_A_F,All CDR3,1.0,0.3333333333333333
+7n2r_C_A_F,Central five,1.0,1.0
+7n2r_C_A_F,ImmuneLLM,1.0,0.7142857142857143
+7n2r_C_A_F,ImmuneLLM (invalid citations penalized),1.0,0.7142857142857143
+3qfj_C_A_E,Random-5,0.3125,0.3125
+3qfj_C_A_E,Length-matched random,0.375,0.3125
+3qfj_C_A_E,All CDR3,1.0,0.3125
+3qfj_C_A_E,Central five,0.8,0.8
+3qfj_C_A_E,ImmuneLLM,0.6,0.5
+3qfj_C_A_E,ImmuneLLM (invalid citations penalized),0.6,0.5
+3gsn_P_H_B,Random-5,0.3333333333333333,0.3333333333333333
+3gsn_P_H_B,Length-matched random,0.4666666666666667,0.3333333333333333
+3gsn_P_H_B,All CDR3,1.0,0.3333333333333333
+3gsn_P_H_B,Central five,1.0,1.0
+3gsn_P_H_B,ImmuneLLM,0.8,0.5714285714285714
+3gsn_P_H_B,ImmuneLLM (invalid citations penalized),0.8,0.5
+7ow6_C_A_E,Random-5,0.3125,0.375
+7ow6_C_A_E,Length-matched random,0.25,0.375
+7ow6_C_A_E,All CDR3,1.0,0.375
+7ow6_C_A_E,Central five,0.6666666666666666,0.8
+7ow6_C_A_E,ImmuneLLM,0.6666666666666666,1.0
+7ow6_C_A_E,ImmuneLLM (invalid citations penalized),0.6666666666666666,1.0
+4g8g_C_A_E,Random-5,0.35714285714285715,0.42857142857142855
+4g8g_C_A_E,Length-matched random,0.7142857142857143,0.42857142857142855
+4g8g_C_A_E,All CDR3,1.0,0.42857142857142855
+4g8g_C_A_E,Central five,0.8333333333333334,1.0
+4g8g_C_A_E,ImmuneLLM,0.8333333333333334,0.5
+4g8g_C_A_E,ImmuneLLM (invalid citations penalized),0.8333333333333334,0.5
+4jfe_C_A_E,Random-5,0.3333333333333333,0.4
+4jfe_C_A_E,Length-matched random,0.26666666666666666,0.4
+4jfe_C_A_E,All CDR3,1.0,0.4
+4jfe_C_A_E,Central five,0.8333333333333334,1.0
+4jfe_C_A_E,ImmuneLLM,0.6666666666666666,1.0
+4jfe_C_A_E,ImmuneLLM (invalid citations penalized),0.6666666666666666,1.0
+1ao7_C_A_E,Random-5,0.3125,0.5
+1ao7_C_A_E,Length-matched random,0.4375,0.5
+1ao7_C_A_E,All CDR3,1.0,0.5
+1ao7_C_A_E,Central five,0.625,1.0
+1ao7_C_A_E,ImmuneLLM,0.75,0.8571428571428571
+1ao7_C_A_E,ImmuneLLM (invalid citations penalized),0.75,0.8571428571428571
+4jff_C_A_E,Random-5,0.3333333333333333,0.4
+4jff_C_A_E,Length-matched random,0.6,0.4
+4jff_C_A_E,All CDR3,1.0,0.4
+4jff_C_A_E,Central five,0.8333333333333334,1.0
+4jff_C_A_E,ImmuneLLM,0.8333333333333334,0.5555555555555556
+4jff_C_A_E,ImmuneLLM (invalid citations penalized),0.8333333333333334,0.5555555555555556

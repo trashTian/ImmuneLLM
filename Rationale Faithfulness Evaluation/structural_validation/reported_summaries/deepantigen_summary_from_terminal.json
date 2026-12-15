@@ -1,0 +1,146 @@
+{
+  "source": "Author-provided terminal summary; individual DeepAntigen predictions and historical run_config.json are not included.",
+  "input_records": 133,
+  "status_counts": {
+    "ok": 132,
+    "unsupported_sequence": 1
+  },
+  "failed_ids": [
+    "3d39_C_A_E"
+  ],
+  "padded_records": 0,
+  "results": [
+    {
+      "cohort": "Full",
+      "scope": "common_valid",
+      "model": "DeepAntigen",
+      "N_initial": 133,
+      "N": 132,
+      "TP": 26,
+      "FN": 106,
+      "sensitivity": 0.19696969696969696,
+      "not_evaluated": 1
+    },
+    {
+      "cohort": "Full",
+      "scope": "common_valid",
+      "model": "ImmuneLLM",
+      "N_initial": 133,
+      "N": 132,
+      "TP": 55,
+      "FN": 77,
+      "sensitivity": 0.4166666666666667,
+      "not_evaluated": 1
+    },
+    {
+      "cohort": "Full",
+      "scope": "all_inputs",
+      "model": "ImmuneLLM",
+      "N_initial": 133,
+      "N": 133,
+      "TP": 56,
+      "FN": 77,
+      "sensitivity": 0.42105263157894735,
+      "not_evaluated": 0
+    },
+    {
+      "cohort": "Pair-disjoint",
+      "scope": "common_valid",
+      "model": "DeepAntigen",
+      "N_initial": 86,
+      "N": 85,
+      "TP": 13,
+      "FN": 72,
+      "sensitivity": 0.15294117647058825,
+      "not_evaluated": 1
+    },
+    {
+      "cohort": "Pair-disjoint",
+      "scope": "common_valid",
+      "model": "ImmuneLLM",
+      "N_initial": 86,
+      "N": 85,
+      "TP": 28,
+      "FN": 57,
+      "sensitivity": 0.32941176470588235,
+      "not_evaluated": 1
+    },
+    {
+      "cohort": "Pair-disjoint",
+      "scope": "all_inputs",
+      "model": "ImmuneLLM",
+      "N_initial": 86,
+      "N": 86,
+      "TP": 29,
+      "FN": 57,
+      "sensitivity": 0.3372093023255814,
+      "not_evaluated": 0
+    },
+    {
+      "cohort": "pTCR-disjoint",
+      "scope": "common_valid",
+      "model": "DeepAntigen",
+      "N_initial": 41,
+      "N": 41,
+      "TP": 4,
+      "FN": 37,
+      "sensitivity": 0.0975609756097561,
+      "not_evaluated": 0
+    },
+    {
+      "cohort": "pTCR-disjoint",
+      "scope": "common_valid",
+      "model": "ImmuneLLM",
+      "N_initial": 41,
+      "N": 41,
+      "TP": 12,
+      "FN": 29,
+      "sensitivity": 0.2926829268292683,
+      "not_evaluated": 0
+    },
+    {
+      "cohort": "pTCR-disjoint",
+      "scope": "all_inputs",
+      "model": "ImmuneLLM",
+      "N_initial": 41,
+      "N": 41,
+      "TP": 12,
+      "FN": 29,
+      "sensitivity": 0.2926829268292683,
+      "not_evaluated": 0
+    },
+    {
+      "cohort": "Joint-disjoint",
+      "scope": "common_valid",
+      "model": "DeepAntigen",
+      "N_initial": 12,
+      "N": 12,
+      "TP": 0,
+      "FN": 12,
+      "sensitivity": 0.0,
+      "not_evaluated": 0
+    },
+    {
+      "cohort": "Joint-disjoint",
+      "scope": "common_valid",
+      "model": "ImmuneLLM",
+      "N_initial": 12,
+      "N": 12,
+      "TP": 4,
+      "FN": 8,
+      "sensitivity": 0.3333333333333333,
+      "not_evaluated": 0
+    },
+    {
+      "cohort": "Joint-disjoint",
+      "scope": "all_inputs",
+      "model": "ImmuneLLM",
+      "N_initial": 12,
+      "N": 12,
+      "TP": 4,
+      "FN": 8,
+      "sensitivity": 0.3333333333333333,
+      "not_evaluated": 0
+    }
+  ]
+}

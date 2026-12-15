@@ -1,0 +1,20 @@
+{
+  "input": "pdb_contact_results/inference_all.csv",
+  "base_script": "infer_sfted_cot_qwen.py",
+  "checkpoint_path": "<local ImmuneLLM checkpoint>",
+  "qwen_path": "<local Qwen3-4B-Instruct-2507>",
+  "esm_path": "<local esm2_t36_3B_UR50D>",
+  "num_queries": 64,
+  "seed": 42,
+  "max_new_tokens": 2048,
+  "output_dir": "inference_results",
+  "limit": null,
+  "allow_missing_weights": false,
+  "base_script_sha256": "175e7d25f82cafc92de8b6e0b974c08f9926f9568bcab50579681a296e05425e",
+  "input_sha256": "94ef958434907146240f7f02649eefc72cae4e05abffe3424a3ff01b0f88bb92",
+  "batch_size": 1,
+  "generation": "original generate_text; do_sample=True, temperature=0.1 in supplied original script",
+  "torch_version": "2.6.0+cu124",
+  "path_note": "Local paths redacted; base_script_sha256 refers to historical original, before path-only cleanup.",
+  "released_base_script_sha256": "5832d95fec7c0cb0532a565d9dfff7bd6d071a7566426e75d606df849cf07509"
+}

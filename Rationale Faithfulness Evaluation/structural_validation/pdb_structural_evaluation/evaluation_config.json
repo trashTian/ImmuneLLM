@@ -1,0 +1,22 @@
+{
+  "n_input": 133,
+  "n_structural": 132,
+  "excluded": [
+    "3d39_C_A_E"
+  ],
+  "seed": 42,
+  "bootstrap_replicates": 10000,
+  "ci": "95% percentile bootstrap of macro means over PDB records; random methods use per-record analytical expectations; no adjustment for shared peptide/CDR3 across different PDBs",
+  "primary": "CDR3 input JUNCTION positions including terminal anchors; valid mapped citations only; zero precision on empty sets; strict precision counts unique chain-assigned invalid identity/position claims as additional false positives; unresolved chain claims not allocated",
+  "central_five": "floor((L-5)/2) zero-based start; five consecutive residues",
+  "random": "uniform without replacement, fixed five or matched valid mapped count; exact expectation; zero precision and recall for m=0",
+  "hypergeom": "one-sided per-complex enrichment; conditional total-hit null via convolution, assumes independent random draws per fixed structure, not biological generalization; per-complex Bonferroni within each subset",
+  "scope": "exact overlap against supplied development corpora only; citation localization, not proof of pairwise interaction or mechanism",
+  "inputs": {
+    "citations": "548496669085f490676bdb2b15b4205da7b02490ca088340d5615a3e245493f8",
+    "contacts": "9a5dffa75a95d1168e4d70755407d18b5dfbcf36617e21cde1d7921926f618b6",
+    "overlap": "5547697ef966b7fa52d0bc5b12ac07839dac1f305d647a4db3630738e15f67c0",
+    "predictions": "9069a241489d2fb82400fb210091aa88db179e89ae2c852659ec731cdab22714",
+    "imgt": "80b3ff06fff19459621f6d996f75adbc042c696f89b7af8f8fef4b9aadfa5cec"
+  }
+}
