@@ -1,0 +1,190 @@
+{
+  "source_sha256": "9069a241489d2fb82400fb210091aa88db179e89ae2c852659ec731cdab22714",
+  "judge_input_sha256": "a4b4cd2fbbe9f6c8e8dd4248a54d37090df7e7a48a88009f83aedaf5457d894d",
+  "pool_size": 77,
+  "sample_size": 30,
+  "seed": 42,
+  "selection": "Sort all valid false negatives by pdbid; random.Random(42).sample without replacement. No rationale quality or contact scores used.",
+  "samples": [
+    {
+      "sample_id": "FN01",
+      "pdbid": "3vxs_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN02",
+      "pdbid": "2f53_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN03",
+      "pdbid": "5wkf_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN04",
+      "pdbid": "5hyj_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN05",
+      "pdbid": "5eu6_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN06",
+      "pdbid": "4g8g_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN07",
+      "pdbid": "3vxr_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN08",
+      "pdbid": "7qpj_E_C_B",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN09",
+      "pdbid": "3uts_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN10",
+      "pdbid": "6zkx_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN11",
+      "pdbid": "2gj6_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN12",
+      "pdbid": "8gvg_P_H_B",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN13",
+      "pdbid": "7phr_P_H_B",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN14",
+      "pdbid": "5c0c_H_F_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN15",
+      "pdbid": "8gvi_P_H_B",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN16",
+      "pdbid": "5nme_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN17",
+      "pdbid": "5yxu_I_C_B",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN18",
+      "pdbid": "1qrn_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN19",
+      "pdbid": "8gvb_P_H_B",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN20",
+      "pdbid": "3vxm_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN21",
+      "pdbid": "6mtm_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN22",
+      "pdbid": "6avf_P_H_B",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN23",
+      "pdbid": "6d78_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN24",
+      "pdbid": "5nmg_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN25",
+      "pdbid": "5c0a_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN26",
+      "pdbid": "7nme_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN27",
+      "pdbid": "8gom_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN28",
+      "pdbid": "5xov_C_A_J",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN29",
+      "pdbid": "7rm4_C_A_D",
+      "ground_truth": 1,
+      "prediction": 0
+    },
+    {
+      "sample_id": "FN30",
+      "pdbid": "1bd2_C_A_E",
+      "ground_truth": 1,
+      "prediction": 0
+    }
+  ]
+}

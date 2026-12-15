@@ -1,0 +1,13 @@
+{
+  "source": "Author-provided terminal summary; original individual scores not available in this release.",
+  "group": "ImmuneLLM (Incorrect; pTCR)",
+  "n_selected": 30,
+  "n_scored": 30,
+  "n_pending": 0,
+  "pending_ids": [],
+  "returned_models": [
+    "gemini-2.5-flash"
+  ],
+  "Factuality_Score_mean": 4.8,
+  "Biophysical_Soundness_Score_mean": 4.6
+}
